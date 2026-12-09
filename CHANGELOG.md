@@ -1,5 +1,11 @@
 # @pycolors/tokens
 
+## 1.3.1
+
+### Patch Changes
+
+- a92b038: Give the brand appearance palettes in `@pycolors/tokens/native` brand-tinted secondary, accent, surface and stroke roles in both modes. Monochrome is unchanged and every reviewed contrast pair keeps its WCAG ratio.
+
 ## 1.3.0
 
 ### Minor Changes
